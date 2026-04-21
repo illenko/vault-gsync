@@ -1,0 +1,4 @@
+vault-gsync
+*.log
+*.pid
+openbao.hcl
