@@ -30,17 +30,17 @@ jobs:
           cache-dependency-path: vault-gsync/go.sum
 
       - name: Run tests
-        working-directory: vault-gsync
+        working-directory: .
         run: go test ./...
 
       - name: Build
-        working-directory: vault-gsync
+        working-directory: .
         run: go build -o vault-gsync .
 
       - uses: actions/upload-artifact@v4
         with:
           name: vault-gsync
-          path: vault-gsync/vault-gsync
+          path: vault-gsync
           if-no-files-found: error
 
   test-vault:
